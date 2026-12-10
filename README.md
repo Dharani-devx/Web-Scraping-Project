@@ -57,4 +57,4 @@ Open the notebook and run all cells. It creates `web_scraped_books.csv`.
 
 ## Author
 
-Dharani
+Dharani Ramalingam
